@@ -72,7 +72,22 @@ public class Menu {
 				System.out.println("Saliendo....");
 				break;
                         case 2: 
+                            
+                            
+                            
                             System.out.println("\nDetalle de la venta ");
+                            
+                            try{
+                            atencion.comprobarcompra();
+                            }catch(Exception e){
+                            System.out.println("xxxxxxxxxxxxxxxxx");
+                            System.out.println("Error antes realiza una venta");
+                            System.out.println("xxxxxxxxxxxxxxxxx");
+
+                            }
+                            
+                            
+                            
                         atencion.comprobarcompra();
                
                             break;
